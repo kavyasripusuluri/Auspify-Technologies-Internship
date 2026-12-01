@@ -1,0 +1,273 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>SkyWeather - Weather Dashboard</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header">
+        <h2>☀ SkyWeather</h2>
+        <span class="live">● LIVE WEATHER</span>
+    </header>
+
+
+    <main class="container">
+
+        <!-- Search Section -->
+        <section class="intro">
+
+            <p class="subtitle">YOUR DAILY WEATHER UPDATE</p>
+
+            <h1>Weather Dashboard</h1>
+
+            <p>Find out what's happening in the sky, wherever you are.</p>
+
+
+            <!-- Location Search with Suggestions -->
+            <div class="search-area">
+
+                <form id="searchForm" class="search-box">
+
+                    <input
+                        type="text"
+                        id="cityInput"
+                        placeholder="Search city, village, mandal, district, state or country..."
+                        autocomplete="off"
+                        required
+                    >
+
+                    <button type="submit" id="searchButton">
+                        Search
+                    </button>
+
+                </form>
+
+                <!-- Live Location Suggestions -->
+                <div id="suggestions" class="suggestions"></div>
+
+            </div>
+
+
+            <!-- Current Location -->
+            <button id="locationButton" class="location-btn">
+                📍 Use My Location
+            </button>
+
+            <p id="message"></p>
+
+        </section>
+
+
+        <!-- Current Weather -->
+        <section class="weather-card">
+
+            <div class="weather-top">
+
+                <div>
+
+                    <p>CURRENT WEATHER</p>
+
+                    <h2 id="cityName">Search for a location</h2>
+
+                    <span id="date">Weather information</span>
+
+                </div>
+
+                <div class="weather-icon" id="weatherIcon">
+                    🌤️
+                </div>
+
+            </div>
+
+
+            <div class="temperature-section">
+
+                <h1 id="temperature">--°C</h1>
+
+                <div>
+
+                    <h3 id="condition">Waiting for data</h3>
+
+                    <p id="feelsLike">Feels like --°C</p>
+
+                </div>
+
+            </div>
+
+
+            <p id="description">
+                Search a location to see its weather.
+            </p>
+
+
+            <div class="min-max">
+
+                <span>
+                    ↑ High: <b id="tempMax">--°</b>
+                </span>
+
+                <span>
+                    ↓ Low: <b id="tempMin">--°</b>
+                </span>
+
+            </div>
+
+        </section>
+
+
+        <!-- Weather Highlights -->
+        <section class="highlights">
+
+            <div class="section-title">
+
+                <div>
+
+                    <p class="subtitle">AT A GLANCE</p>
+
+                    <h2>Today's Highlights</h2>
+
+                </div>
+
+                <button id="unitToggle" class="unit-btn">
+                    °C / °F
+                </button>
+
+            </div>
+
+
+            <div class="details-grid">
+
+
+                <!-- Humidity -->
+                <div class="detail-card">
+
+                    <span>💧 Humidity</span>
+
+                    <h2 id="humidity">--%</h2>
+
+                    <p>Moisture in the air</p>
+
+                </div>
+
+
+                <!-- Wind -->
+                <div class="detail-card">
+
+                    <span>💨 Wind Speed</span>
+
+                    <h2 id="wind">-- m/s</h2>
+
+                    <p>Current wind conditions</p>
+
+                </div>
+
+
+                <!-- Pressure -->
+                <div class="detail-card">
+
+                    <span>🌡️ Pressure</span>
+
+                    <h2 id="pressure">-- hPa</h2>
+
+                    <p>Atmospheric pressure</p>
+
+                </div>
+
+
+                <!-- Visibility -->
+                <div class="detail-card">
+
+                    <span>👁 Visibility</span>
+
+                    <h2 id="visibility">-- km</h2>
+
+                    <p>How far you can see</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Sunrise, Sunset and Recent Searches -->
+        <section class="bottom-section">
+
+
+            <!-- Sunrise and Sunset -->
+            <div class="info-card">
+
+                <h2>🌅 Sunrise & Sunset</h2>
+
+                <div class="sun-details">
+
+                    <div>
+
+                        <p>☀ Sunrise</p>
+
+                        <h3 id="sunrise">--:--</h3>
+
+                    </div>
+
+
+                    <div>
+
+                        <p>🌇 Sunset</p>
+
+                        <h3 id="sunset">--:--</h3>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- Recent Searches -->
+            <div class="info-card">
+
+                <h2>🕒 Recent Searches</h2>
+
+                <div id="recentList">
+
+                    <p>No recent searches</p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- Last Updated -->
+        <p class="updated" id="updatedAt"></p>
+
+
+    </main>
+
+
+    <!-- Footer -->
+    <footer>
+
+        <p>
+            ☀ SkyWeather | Weather data powered by OpenWeather
+        </p>
+
+    </footer>
+
+
+    <!-- JavaScript -->
+    <script src="script.js"></script>
+
+</body>
+
+</html>
