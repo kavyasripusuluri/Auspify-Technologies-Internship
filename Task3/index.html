@@ -1,0 +1,149 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TaskFlow | To-Do Application</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="app-container">
+
+        
+<!-- Header -->
+<header class="header">
+
+    <div class="logo">
+        <span class="logo-icon">✓</span>
+
+        <h2 id="taskFlowTitle"
+            class="taskflow-title"
+            tabindex="0"
+            role="button"
+            aria-label="Show all tasks">
+            TaskFlow
+        </h2>
+    </div>
+
+    <span id="currentDate" class="date"></span>
+
+</header>
+
+
+        <!-- Welcome -->
+        <section class="welcome">
+            <h1>Manage Your Tasks</h1>
+            <p>Stay organized, focused and productive every day.</p>
+        </section>
+
+       
+
+<!-- Statistics Section -->
+
+<section class="stats">
+
+    <div class="stat-card total-card clickable-card"
+         data-filter="all"
+         tabindex="0">
+
+        <h3 class="card-title">Total Tasks</h3>
+        <h2 id="totalTasks">0</h2>
+        <p>View all tasks →</p>
+
+    </div>
+
+    <div class="stat-card pending-card clickable-card"
+         data-filter="pending"
+         tabindex="0">
+
+        <h3 class="card-title">Pending Tasks</h3>
+        <h2 id="pendingTasks">0</h2>
+        <p>View pending tasks →</p>
+
+    </div>
+
+    <div class="stat-card completed-card clickable-card"
+         data-filter="completed"
+         tabindex="0">
+
+        <h3 class="card-title">Completed Tasks</h3>
+        <h2 id="completedTasks">0</h2>
+        <p>View completed tasks →</p>
+
+    </div>
+
+</section>
+
+
+
+        <!-- Progress -->
+        <section class="progress-section">
+            <div class="progress-heading">
+                <h3>Daily Progress</h3>
+                <span id="progressText">0%</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progressFill"></div>
+            </div>
+        </section>
+
+        <!-- Tasks -->
+        <section class="task-section">
+
+            <h2>My Tasks</h2>
+
+            <form id="taskForm" class="task-form">
+
+                <input
+                    type="text"
+                    id="taskInput"
+                    placeholder="Enter your task..."
+                    maxlength="100"
+                    required
+                >
+
+                <button type="submit">+ Add Task</button>
+
+            </form>
+
+            <!-- Filter Buttons -->
+            <div class="filters">
+
+                <button class="filter-btn active" data-filter="all">
+                    All
+                </button>
+
+                <button class="filter-btn" data-filter="pending">
+                    Pending
+                </button>
+
+                <button class="filter-btn" data-filter="completed">
+                    Completed
+                </button>
+
+            </div>
+
+            <!-- Task List -->
+            <div id="taskList" class="task-list"></div>
+
+            <p id="emptyMessage" class="empty-message">
+                No tasks yet. Add your first task!
+            </p>
+
+        </section>
+
+        <!-- Footer -->
+        <footer>
+            <p>Stay focused. Complete your goals. ✨</p>
+            <p>TaskFlow | Personal Productivity App</p>
+        </footer>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
