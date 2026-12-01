@@ -60,9 +60,34 @@ Developed a task management application using HTML, CSS and JavaScript to help u
 
 [View Task 03 Source Code](./Task3/)
 
-### Task 04 – Coming Soon
+### Task 04 – SkyWeather: Weather Report Website
 
-Details will be updated after completing the fourth internship task.
+Developed a responsive weather report website using HTML, CSS and JavaScript to provide real-time weather information for different locations.
+
+**Features:**
+- Search for weather information by city and location name.
+- Live location search suggestions while typing.
+- Search for available villages, towns, mandals, districts, states and countries.
+- Display current temperature and weather conditions.
+- Show humidity, wind speed, atmospheric pressure and visibility.
+- Display sunrise and sunset timings.
+- Convert temperature between Celsius and Fahrenheit.
+- Get weather information using the user's current location.
+- Display recent searches using browser Local Storage.
+- Integrated OpenWeather API for real-time weather information.
+- Used Open-Meteo Geocoding API for location search and suggestions.
+- Responsive user interface for desktop and mobile devices.
+
+**Technologies Used:**
+- HTML5
+- CSS3
+- JavaScript
+- OpenWeather API
+- Open-Meteo Geocoding API
+- Browser Geolocation API
+- Browser Local Storage
+
+[View Task 04 Source Code](./Task4/)
 
 ## Internship Organization
 
